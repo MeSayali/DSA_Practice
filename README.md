@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MeSayali/DSA_Practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MeSayali/DSA_Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/MeSayali/DSA_Practice/tree/master/0463-island-perimeter) |
+| [0495-teemo-attacking](https://github.com/MeSayali/DSA_Practice/tree/master/0495-teemo-attacking) |
 | [0506-relative-ranks](https://github.com/MeSayali/DSA_Practice/tree/master/0506-relative-ranks) |
 | [0977-squares-of-a-sorted-array](https://github.com/MeSayali/DSA_Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1140-stone-game-ii](https://github.com/MeSayali/DSA_Practice/tree/master/1140-stone-game-ii) |
@@ -416,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/MeSayali/DSA_Practice/tree/master/0258-add-digits) |
 | [0289-game-of-life](https://github.com/MeSayali/DSA_Practice/tree/master/0289-game-of-life) |
+| [0495-teemo-attacking](https://github.com/MeSayali/DSA_Practice/tree/master/0495-teemo-attacking) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/MeSayali/DSA_Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/MeSayali/DSA_Practice/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/MeSayali/DSA_Practice/tree/master/3498-reverse-degree-of-a-string) |

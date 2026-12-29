@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/MeSayali/DSA_Practice/tree/master/0463-island-perimeter) |
 | [0495-teemo-attacking](https://github.com/MeSayali/DSA_Practice/tree/master/0495-teemo-attacking) |
 | [0506-relative-ranks](https://github.com/MeSayali/DSA_Practice/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/MeSayali/DSA_Practice/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/MeSayali/DSA_Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1140-stone-game-ii](https://github.com/MeSayali/DSA_Practice/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/MeSayali/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/MeSayali/DSA_Practice/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MeSayali/DSA_Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/MeSayali/DSA_Practice/tree/master/0506-relative-ranks) |
+| [0561-array-partition](https://github.com/MeSayali/DSA_Practice/tree/master/0561-array-partition) |
 | [0977-squares-of-a-sorted-array](https://github.com/MeSayali/DSA_Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1202-smallest-string-with-swaps](https://github.com/MeSayali/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MeSayali/DSA_Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/MeSayali/DSA_Practice/tree/master/0561-array-partition) |
 | [0678-valid-parenthesis-string](https://github.com/MeSayali/DSA_Practice/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MeSayali/DSA_Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1386-cinema-seat-allocation](https://github.com/MeSayali/DSA_Practice/tree/master/1386-cinema-seat-allocation) |
@@ -631,4 +634,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/MeSayali/DSA_Practice/tree/master/1202-smallest-string-with-swaps) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/MeSayali/DSA_Practice/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
